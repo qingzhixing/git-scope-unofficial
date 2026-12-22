@@ -5,6 +5,56 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.4.0](https://github.com/qingzhixing/git-scope-unofficial/compare/v1.3.0...v1.4.0) (2026-12-22)
+
+
+### Features
+
+* add achievement badges with progress to the next tier ([#68](https://github.com/qingzhixing/git-scope-unofficial/issues/68)) ([d001c83](https://github.com/qingzhixing/git-scope-unofficial/commit/d001c83eb457472a1595a37d1a055470a33ab030))
+* add comprehensive stats across extension, website, and leaderboard ([cc7c285](https://github.com/qingzhixing/git-scope-unofficial/commit/cc7c2858dfc5904898febc11334f450c45348a94))
+* add Firefox 140+ build target ([#72](https://github.com/qingzhixing/git-scope-unofficial/issues/72)) ([7e5482b](https://github.com/qingzhixing/git-scope-unofficial/commit/7e5482bdd2eb3ea0507b00c448f1327f11e571bc))
+* add landing page and GitHub profile comparison tool ([2831102](https://github.com/qingzhixing/git-scope-unofficial/commit/283110205d9635c5ae1c672c3e9ed049bb2bb9a6))
+* add leaderboard page with GitHub OAuth and ranking ([6e5c3ce](https://github.com/qingzhixing/git-scope-unofficial/commit/6e5c3ce1f57b81a8e81947c7fd4e1522297a362a))
+* add personal analytics dashboard with traffic data ([3c6aab6](https://github.com/qingzhixing/git-scope-unofficial/commit/3c6aab61089a10b9e40c598ff2a18816f001d3e0))
+* add personal analytics dashboard with traffic data (v2.0.0) ([0edb05f](https://github.com/qingzhixing/git-scope-unofficial/commit/0edb05fb3c5e3226f13e48a6adb4355f8cd49e45))
+* add personality badge, velocity tracking, repo timeline, and profile comparison ([5a77ed1](https://github.com/qingzhixing/git-scope-unofficial/commit/5a77ed11e35de874db3b976e3996a618421a5ced))
+* add profile stats, languages, commit activity, and rich repo detail ([e1b644b](https://github.com/qingzhixing/git-scope-unofficial/commit/e1b644b9c07637fdde0276ce6c811bf3ef0456b0))
+* add proper logo - gradient background, contribution grid, insight lens with bar chart ([38eed35](https://github.com/qingzhixing/git-scope-unofficial/commit/38eed35a94a29cc4d8f01066b2b4692930b451a3))
+* comprehensive stats across extension, website, and leaderboard ([38aa14e](https://github.com/qingzhixing/git-scope-unofficial/commit/38aa14ed06b62ce133fbe5e25856fc75292f3a54))
+* enhanced compare page with full stats and head-to-head scoring ([3a0e50e](https://github.com/qingzhixing/git-scope-unofficial/commit/3a0e50ed0c0c4bf59c3e70163b5ecde095a2718d))
+* enhanced dashboard with personality, velocity, timeline, and comparison ([bf01e8f](https://github.com/qingzhixing/git-scope-unofficial/commit/bf01e8f2cbcd4678881830a76e6258f92b92f97d))
+* implement core dashboard UI, SVG charting, and GitHub profile content script integration ([f27ea4b](https://github.com/qingzhixing/git-scope-unofficial/commit/f27ea4b17697c5fed5bda6ac2206af05661e4804))
+* implement GitHub OAuth flow and GraphQL API integration for GitScope extension ([f3e3883](https://github.com/qingzhixing/git-scope-unofficial/commit/f3e38832543dcacbf2205f03b0f4d6407cd6fb93))
+* initial release of GitHub Profile Insights extension ([34c44cf](https://github.com/qingzhixing/git-scope-unofficial/commit/34c44cf1021a5b2c708e56f4d5ea9e60d42a763a))
+* landing page and GitHub profile comparison tool ([4838aa6](https://github.com/qingzhixing/git-scope-unofficial/commit/4838aa6bbb6ea44e126cd9cee09865f0b267c75e))
+* leaderboard page with ranking among followed users ([7ff0df5](https://github.com/qingzhixing/git-scope-unofficial/commit/7ff0df5c126f5378ff202867e700bf9f2f4f40ce))
+* replace device flow with proper OAuth redirect via Cloudflare Worker ([78359c2](https://github.com/qingzhixing/git-scope-unofficial/commit/78359c2b4b5f6d5eb727691d6f093b3f7c94b615))
+* replace PAT input with GitHub OAuth Device Flow ([dabd5f4](https://github.com/qingzhixing/git-scope-unofficial/commit/dabd5f45e67a575b55e4eaa17d700ddf1dd2fb66))
+
+
+### Bug Fixes
+
+* add background service worker for API calls, fix GraphQL errors ([65c33a4](https://github.com/qingzhixing/git-scope-unofficial/commit/65c33a42555058525c5bd5f439d5f3b333efba8a))
+* bind oauth state to the browser and cover releases with tests ([#52](https://github.com/qingzhixing/git-scope-unofficial/issues/52)) ([7996ab9](https://github.com/qingzhixing/git-scope-unofficial/commit/7996ab9dcf796bfc5b36e0439dbf1fd10e1937dc))
+* broader OAuth scopes and return partial data on GraphQL errors ([6275bcd](https://github.com/qingzhixing/git-scope-unofficial/commit/6275bcdf2637fd3e5a140288f4319c27bfc48177))
+* **ci:** grant deploy job pages+id-token permissions ([bad929b](https://github.com/qingzhixing/git-scope-unofficial/commit/bad929bbba2fd4ff19e1fff678d402245a860430))
+* **ci:** grant Pages deploy job the required permissions ([1622050](https://github.com/qingzhixing/git-scope-unofficial/commit/16220501da04d6b2f62086e5e8f0c51749b50ac0))
+* **ci:** move permissions to job level (SonarCloud S8233/S8264) ([677bc10](https://github.com/qingzhixing/git-scope-unofficial/commit/677bc10a5d35fd69dbb5b7cb181b6b6043cba4f7))
+* current-streak calc breaks on trailing empty day ([#39](https://github.com/qingzhixing/git-scope-unofficial/issues/39)) ([5acdf39](https://github.com/qingzhixing/git-scope-unofficial/commit/5acdf39d9295d535fd5c12e23b506768892f4617))
+* decide the store outcome by querying the store ([#54](https://github.com/qingzhixing/git-scope-unofficial/issues/54)) ([ff17874](https://github.com/qingzhixing/git-scope-unofficial/commit/ff17874495287e84fbb867c55ceed65d54e04eea))
+* **deps:** bump postcss to 8.5.26 to patch source map path traversal ([#49](https://github.com/qingzhixing/git-scope-unofficial/issues/49)) ([b2f9d4f](https://github.com/qingzhixing/git-scope-unofficial/commit/b2f9d4f3794014836bf408faab1838cab46c22bd))
+* **deps:** patch undici to 7.30.1 ([#60](https://github.com/qingzhixing/git-scope-unofficial/issues/60)) ([dda376b](https://github.com/qingzhixing/git-scope-unofficial/commit/dda376b95954005a420f7851dcd1bbfc44b002cb))
+* **deps:** upgrade vite to patch high-severity vulnerabilities and add workspace preamble ([c96f718](https://github.com/qingzhixing/git-scope-unofficial/commit/c96f718110c026b306c59e2e2232eb0eee21ea4e))
+* normalize GitHub traffic API timestamp field to date ([c0d264d](https://github.com/qingzhixing/git-scope-unofficial/commit/c0d264d4b700dabffaca2e0b9db4c042d280b023))
+* OAuth callback now saves token via content script ([65e9010](https://github.com/qingzhixing/git-scope-unofficial/commit/65e90107c15725ffa216c664879d532e8ee7c79f))
+* read popup version from manifest and align version sources ([#42](https://github.com/qingzhixing/git-scope-unofficial/issues/42)) ([34de6e4](https://github.com/qingzhixing/git-scope-unofficial/commit/34de6e43683ee75c9464493a924c00c4f5ae6da0))
+* resolve vite security vulnerabilities via npm audit fix ([86d5df8](https://github.com/qingzhixing/git-scope-unofficial/commit/86d5df8fac157652db8adb5124c552ddc755e381))
+* split profile query to avoid GitHub resource limits ([#41](https://github.com/qingzhixing/git-scope-unofficial/issues/41)) ([4353dc7](https://github.com/qingzhixing/git-scope-unofficial/commit/4353dc720e480bd1e91db18d84332fc9d06764b5))
+* stop reporting unpublished releases as published and clear SonarCloud findings ([#56](https://github.com/qingzhixing/git-scope-unofficial/issues/56)) ([6210d43](https://github.com/qingzhixing/git-scope-unofficial/commit/6210d43a40aa6a4491504f1575ee706b62329fb8))
+* use localeCompare in year sort for consistent ordering ([7d86d6b](https://github.com/qingzhixing/git-scope-unofficial/commit/7d86d6be88ea19c28b8cf70eb42284168df46412))
+* use plain v-prefixed tags for release-please ([#45](https://github.com/qingzhixing/git-scope-unofficial/issues/45)) ([51fe3c7](https://github.com/qingzhixing/git-scope-unofficial/commit/51fe3c755b47d6310f454b5c9964769e0606c383))
+* use registered callback URL with state param for web OAuth flow ([8bbfa23](https://github.com/qingzhixing/git-scope-unofficial/commit/8bbfa23392e4088187116015c148b41e8f36ee74))
+
 ## [1.3.0](https://github.com/Sagargupta16/GitScope/compare/v1.2.3...v1.3.0) (2026-11-13)
 
 
